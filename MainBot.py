@@ -17,8 +17,7 @@ with open("table.txt") as inFile:
     table_name = temp[1]
 
 CREDENTIALS_FILE = 'creds_bot_1.json'             # путь к файлу от google проекта 
-# spreadsheet_id = '1Zt03j6mPCW6EOPMutPri7rQt8klvCaARo_oe3Rbb8zs'     # id таблицы (из ссылки на таблицу)
-# table_name = "Malayacasinofan"
+
 
 bot = telebot.TeleBot(TOKEN)  # сюда нужно вписать ваш API key от официального бота @BotFather
 queue = {}
